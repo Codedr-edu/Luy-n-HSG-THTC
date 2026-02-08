@@ -1,0 +1,8 @@
+finp = open("STR.INP", 'r')
+fout = open("STR.OUT", 'w')
+n = finp.readline()
+a = n.count("1")
+b = n.count("0")
+c = len(n)-(a+b)
+fout.write(str(c))
+fout.close()
